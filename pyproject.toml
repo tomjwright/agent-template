@@ -21,7 +21,7 @@ dependencies = [
 
 [dependency-groups]
 dev = [
-    "mutmut==3.8.1",
+    "mutmut==3.10.0",
     "mypy>=1.11",
     "pip-audit>=2.7",
     "pip-licenses>=5",
